@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Muhammadamin Mamatxanov — Full-Stack Developer and Founder of Sloteach.ai">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Muhammadamin Mamatxanov — Full-Stack Engineer, Founder and AI Builder">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#06120e"/>
@@ -64,19 +64,19 @@
     <text x="62" y="166" class="sans in d2" font-size="60" font-weight="800" letter-spacing="-1.5" fill="url(#nameFill)">Muhammadamin</text>
     <text x="62" y="230" class="sans in d3" font-size="60" font-weight="800" letter-spacing="-1.5" fill="url(#nameFill)">Mamatxanov</text>
 
-    <text x="64" y="276" class="sans in d4" font-size="22" fill="#9ca3af">Full-Stack Developer <tspan fill="#10b981">·</tspan> Founder of <tspan fill="#e5e7eb" font-weight="600">Sloteach.ai</tspan></text>
+    <text x="64" y="276" class="sans in d4" font-size="22" fill="#9ca3af">Full-Stack Engineer <tspan fill="#10b981">·</tspan> Founder <tspan fill="#10b981">·</tspan> <tspan fill="#e5e7eb" font-weight="600">AI Builder</tspan></text>
 
     <g class="in d5 mono" font-size="13">
       <rect x="64" y="300" width="80" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text x="104" y="320" text-anchor="middle" fill="#d1d5db">Next.js</text>
+      <text x="104" y="320" text-anchor="middle" fill="#d1d5db">NestJS</text>
       <rect x="154" y="300" width="80" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text x="194" y="320" text-anchor="middle" fill="#d1d5db">Node.js</text>
-      <rect x="244" y="300" width="104" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text x="296" y="320" text-anchor="middle" fill="#d1d5db">PostgreSQL</text>
-      <rect x="358" y="300" width="72" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text x="394" y="320" text-anchor="middle" fill="#d1d5db">Python</text>
-      <rect x="440" y="300" width="112" height="30" rx="8" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
-      <text x="496" y="320" text-anchor="middle" fill="#6ee7b7">AI · Claude</text>
+      <text x="194" y="320" text-anchor="middle" fill="#d1d5db">Django</text>
+      <rect x="244" y="300" width="88" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="288" y="320" text-anchor="middle" fill="#d1d5db">FastAPI</text>
+      <rect x="342" y="300" width="80" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="382" y="320" text-anchor="middle" fill="#d1d5db">Next.js</text>
+      <rect x="432" y="300" width="112" height="30" rx="8" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+      <text x="488" y="320" text-anchor="middle" fill="#6ee7b7">AI · Claude</text>
     </g>
 
     <text x="64" y="364" class="mono in d6" font-size="13" fill="#6b7280">Uzbekistan  ·  UTC+5  ·  github.com/muhammadaminmamatxanov</text>
@@ -95,10 +95,10 @@
       <g class="mono" font-size="15">
         <text x="690" y="119" clip-path="url(#t1)"><tspan fill="#10b981">❯</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
         <text x="690" y="145" clip-path="url(#t2)" fill="#8b949e">full-stack developer · founder</text>
-        <text x="690" y="179" clip-path="url(#t3)"><tspan fill="#10b981">❯</tspan><tspan fill="#e6edf3"> cat stack.txt</tspan></text>
-        <text x="690" y="205" clip-path="url(#t4)" fill="#8b949e">typescript  next.js  node  python</text>
-        <text x="690" y="239" clip-path="url(#t5)"><tspan fill="#10b981">❯</tspan><tspan fill="#e6edf3"> ls ~/projects</tspan></text>
-        <text x="690" y="265" clip-path="url(#t6)"><tspan fill="#6ee7b7">sloteach.ai</tspan><tspan fill="#e6edf3">  labbay  bots  fiffa.uz</tspan></text>
+        <text x="690" y="179" clip-path="url(#t3)"><tspan fill="#10b981">❯</tspan><tspan fill="#e6edf3"> cat backend.txt</tspan></text>
+        <text x="690" y="205" clip-path="url(#t4)" fill="#8b949e">nestjs · node · django · fastapi</text>
+        <text x="690" y="239" clip-path="url(#t5)"><tspan fill="#10b981">❯</tspan><tspan fill="#e6edf3"> echo $FOCUS</tspan></text>
+        <text x="690" y="265" clip-path="url(#t6)"><tspan fill="#6ee7b7">saas</tspan><tspan fill="#e6edf3"> · ai agents · telegram bots</tspan></text>
         <g opacity="0">
           <animate attributeName="opacity" from="0" to="1" begin="5.4s" dur="0.01s" fill="freeze"/>
           <text x="690" y="305" fill="#10b981">❯</text>
