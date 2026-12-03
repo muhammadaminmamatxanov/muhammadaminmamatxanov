@@ -29,10 +29,10 @@ I'm a full-stack developer and founder from Uzbekistan. I take products from an 
 ## 🚀 Featured work
 
 <p align="center">
-  <a href="https://sloteach.ai"><img src="./assets/card-sloteach.svg" width="49%" alt="Sloteach.ai" /></a><img src="./assets/card-labbay.svg" width="49%" alt="Labbay" />
+  <a href="https://sloteach.ai"><img src="./assets/projects/sloteach.svg" width="49%" alt="Sloteach.ai" /></a><img src="./assets/projects/labbay.svg" width="49%" alt="Labbay" />
 </p>
 <p align="center">
-  <a href="https://t.me/Muzaffarov1c_777"><img src="./assets/card-bots.svg" width="49%" alt="Telegram Bots" /></a><a href="https://fiffa.uz"><img src="./assets/card-fiffa.svg" width="49%" alt="fiffa.uz" /></a>
+  <a href="https://t.me/Muzaffarov1c_777"><img src="./assets/projects/bots.svg" width="49%" alt="Telegram Bots" /></a><a href="https://fiffa.uz"><img src="./assets/projects/fiffa.svg" width="49%" alt="fiffa.uz" /></a>
 </p>
 
 ## 🛠 Tech arsenal
