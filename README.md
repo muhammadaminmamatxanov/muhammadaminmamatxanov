@@ -42,11 +42,7 @@ I'm a full-stack developer and founder from Uzbekistan. I take products from an 
 ## 📊 Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=muhammadaminmamatxanov&theme=github-dark-blue&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadaminmamatxanov&bg_color=0d1117&color=c9d1d9&line=10B981&point=ffffff&area=true&area_color=10B981&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=muhammadaminmamatxanov&theme=github-dark-blue&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
 </p>
 
 <p align="center">
