@@ -10,13 +10,21 @@
 
 ## 👋 About me
 
-I'm a full-stack developer and founder from Uzbekistan. I take products from an empty repo to real users — database, API, frontend, infrastructure and AI — and I care about the last 10% that makes software feel finished.
+I'm a full-stack developer and founder from Uzbekistan. I take products from an empty repo to real users — frontend, backend, data, infrastructure and AI — and I care about the last 10% that makes software feel finished.
 
 - 🦥 Founder of **[Sloteach.ai](https://sloteach.ai)** — a learning super-app with courses, driving-test prep and an AI tutor
 - 💬 Building **Labbay** — an AI inbox that answers customers on Instagram, Telegram and websites
-- 🤖 Building Telegram bots and web apps for businesses
+- 🤖 Shipping Telegram bots and web apps for businesses
 - 🧠 Deep into AI engineering: Claude API, Claude Code, MCP servers
 - ⚡ Fun fact: the first version of Labbay went from zero to working product in 5 days
+
+## 🧰 What I build
+
+- **SaaS & web platforms** — monorepos with student, teacher and admin apps, real-time chat, payments and AI features
+- **Telegram bots** — auto-posting, broadcasts, admin panels, mandatory subscription, Mini Apps
+- **AI products** — assistants and agents on Claude and OpenAI, connected to real tools through MCP
+- **Brand websites** — scroll-driven storytelling with GSAP and three.js, multilingual and SEO-ready
+- **Integrations** — Payme, Click, Eskiz SMS, Google OAuth, Instagram and Telegram APIs
 
 ## 🚀 Featured work
 
@@ -27,16 +35,10 @@ I'm a full-stack developer and founder from Uzbekistan. I take products from an 
   <a href="https://t.me/Muzaffarov1c_777"><img src="./assets/card-bots.svg" width="49%" alt="Telegram Bots" /></a><a href="https://fiffa.uz"><img src="./assets/card-fiffa.svg" width="49%" alt="fiffa.uz" /></a>
 </p>
 
-## 🛠 Tech stack
+## 🛠 Tech arsenal
 
-<p align="center"><b>Frontend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,html,css" alt="Frontend" />
-</p>
-<p align="center"><b>Backend & data</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,redis,py" alt="Backend" />
-</p>
-<p align="center"><b>Infrastructure & tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=nginx,cloudflare,vercel,ubuntu,githubactions,git,pnpm,sentry" alt="Infrastructure" />
+<p align="center">
+  <img src="./assets/tech-arsenal.svg" width="100%" alt="Tech arsenal: TypeScript, JavaScript, React, Next.js, Tailwind CSS, shadcn/ui, GSAP, three.js, Framer Motion, Node.js, Express, Python, Prisma, Socket.IO, PostgreSQL, Redis, BullMQ, MongoDB, Claude API, MCP, OpenAI, Telegram Bot API, aiogram 3, Turborepo, Nginx, PM2, Cloudflare, Vercel, Sentry, PostHog and more" />
 </p>
 
 ## 📊 Activity
